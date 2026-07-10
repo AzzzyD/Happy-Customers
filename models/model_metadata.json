@@ -1,0 +1,14 @@
+{
+  "features": [
+    "X1",
+    "X3",
+    "X6"
+  ],
+  "best_params": {
+    "svc__C": 10,
+    "svc__gamma": 1,
+    "svc__kernel": "rbf"
+  },
+  "honest_nested_cv_accuracy_mean": 0.6664,
+  "honest_nested_cv_accuracy_std": 0.0867
+}
